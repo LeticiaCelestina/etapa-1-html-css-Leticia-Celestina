@@ -1,0 +1,12 @@
+.titulo-principal img{
+    display: block;
+    width: 570px;
+    height: auto;
+}
+.titulo-principal h1{
+    width: 300px;
+    float: left;
+    font-size: 28px;
+    margin-top: 5px;
+    text-align: center;
+}
