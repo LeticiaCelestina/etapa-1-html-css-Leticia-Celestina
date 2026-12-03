@@ -9,6 +9,46 @@
             color: #ffffff;
             font-family: "Times New Roman", Times, serif;
     }
+        .titulo-principal {
+            float: left;
+        }
+        .titulo-principal img {
+            display: block;
+            width: 450px;
+            height: auto;
+        }
+        .titulo-principal h1 {
+            width: 450px;
+            font-size: 28px;
+            margin-top: 5px;
+            text-align: center;
+        }
+        .balao-de-fala {
+            position: absolute;
+            z-index: 1; 
+            top: 15px;
+            right: 200px;
+            margin: 10px;
+            background: #6a1717;
+            border-radius: 16px;
+            padding: 15px 20px;
+            color: #ffffff;
+            font-size: 13px;
+            line-height: 1.35;
+            max-width: 660px;
+       }
+       .balao-de-fala p {
+            margin: 0;
+       }
+       .balao-de-fala::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            right: 20px;
+            border-width: 20px 0 0 20px;
+            border-style: solid;
+            border-color: #6a1717 transparent transparent transparent;
+       }
     </style>
  </head>
 
@@ -17,8 +57,9 @@
         <img src="Ordem paranormal.jpe" alt="Ordem Paranormal" width="570" height="180">
         <h1>- Ordem Cronológica do RPG - </h1>
     </div>
-    <div>
-        <img src="Captura de tela 2026-11-29 151728.png" alt="Agatha" style="float: right; width: 300px; position: relative; top:-100px">
-    </div>
+        <div class="balao-de-fala">
+            <p> O paranormal não vem para a nossa realidade de maneira fácil. Ou pelo menos, as coisas deveriam ser assim... O mundo tem uma base de sanidade sólida, por isso as manifestações paranormais do Outro Lado são apenas encontradas em locais específicos. A membrana que separa a nossa realidade do Outro Lado pode ser enfraquecida pelo Medo, e diversos grupos de ocultistas estão dispostos a fazer o que for preciso para enfraquecer essa Membrana e invocar as entidades do Outro Lado. Por causa disso, uma organização de detetives paranormais foi criada: a Ordo Realitas. Os agentes da Ordem secretamente investigam e combatem o paranormal, protegendo a Realidade e lutando contra aqueles que estão apenas dispostos a mergulhar o mundo em caos. Ordem Paranormal é um universo de investigação paranormal, criado por Rafael Lange.</p>
+        </div>
+        <img src="Captura de tela 2026-11-29 151728.png" alt="Agatha" style="float: right; width: 300px; position: relative; top: 160px">
 </body>
 </html>
